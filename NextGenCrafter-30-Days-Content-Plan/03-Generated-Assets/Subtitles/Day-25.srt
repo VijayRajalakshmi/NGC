@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,000
+This is how a real website project goes from your initial idea to live launch.
+
+2
+00:00:06,000 --> 00:00:12,000
+Step one and two: client discussion and clear requirement collection.
+
+3
+00:00:12,000 --> 00:00:18,000
+Step three and four: UI UX design followed by clean, responsive development.
+
+4
+00:00:18,000 --> 00:00:24,000
+Step five and six: thorough testing across devices and zero-downtime deployment.
+
+5
+00:00:24,000 --> 00:00:30,000
+And step seven: reliable post-launch support as your business grows.
+
+6
+00:00:30,000 --> 00:00:36,000
+Start your website project with Next Gen Crafter Technologies.

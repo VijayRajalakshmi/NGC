@@ -1,0 +1,17 @@
+.industries-hub-hero { padding-top: 10rem; background: var(--color-bg); }
+.industries-hub-content { max-width: 900px; margin-top: 5rem; }
+.industries-hub-content h1, .industries-hub-cta h2 { margin: 0; font-family: var(--font-heading); font-size: clamp(2.5rem, 6vw, 5.5rem); letter-spacing: -0.07em; line-height: 1; }
+.industries-hub-content > p:last-child { max-width: 670px; margin: 1.4rem 0 0; color: var(--color-text-secondary); font-size: 1.05rem; line-height: 1.75; }
+.industries-hub-list, .industries-hub-cta { background: var(--color-white); }
+.industry-hub-grid { display: grid; gap: 0.8rem; }
+.industry-hub-grid article { min-height: 260px; padding: 1.4rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg); transition: transform 180ms ease, box-shadow 180ms ease; }
+.industry-hub-grid article:hover { box-shadow: var(--shadow-soft); transform: translateY(-5px); }
+.industry-hub-grid article > div { display: flex; justify-content: space-between; color: var(--color-brand); }
+.industry-hub-grid h2 { margin: 4rem 0 0.6rem; font-family: var(--font-heading); font-size: 1.35rem; letter-spacing: -0.05em; }
+.industry-hub-grid p { max-width: 285px; margin: 0; color: var(--color-text-secondary); font-size: 0.84rem; line-height: 1.7; }
+.industry-hub-grid a { display: inline-flex; align-items: center; gap: 0.3rem; margin-top: 1.2rem; color: var(--color-text); font-size: 0.75rem; font-weight: 800; text-decoration: none; }
+.industry-hub-grid a:hover { color: var(--color-brand); }
+.industries-hub-cta .hub-cta-panel { padding: clamp(1.4rem, 5vw, 4rem); border-radius: var(--radius-md); background: linear-gradient(120deg, var(--color-soft-blue), var(--color-soft-violet)); }
+.industries-hub-cta h2 { max-width: 760px; margin-bottom: 1.8rem; font-size: clamp(2rem, 4.5vw, 4rem); }
+@media (min-width: 700px) { .industry-hub-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (min-width: 1050px) { .industry-hub-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }

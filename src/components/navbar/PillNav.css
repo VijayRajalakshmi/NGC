@@ -1,0 +1,149 @@
+/* =========================================================
+   PILLNAV — REACT BITS PILLNAV-JS-CSS (PALETTE A LIGHT THEME)
+========================================================= */
+
+.pill-nav-items {
+  position: relative;
+  display: flex;
+  align-items: center;
+  height: 42px;
+  background: var(--pill-base, #F2F0FF);
+  border: 1px solid rgba(229, 231, 242, 0.9);
+  border-radius: 9999px;
+  padding: 3px;
+}
+
+.pill-list {
+  list-style: none;
+  display: flex;
+  align-items: stretch;
+  gap: 3px;
+  margin: 0;
+  padding: 0;
+  height: 100%;
+}
+
+.pill-list-item {
+  display: flex;
+  height: 100%;
+  position: relative;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 0 15px;
+  background: var(--pill-bg, #FFFFFF);
+  color: var(--pill-text, #20243A);
+  text-decoration: none;
+  border-radius: 9999px;
+  box-sizing: border-box;
+  font-family: var(--font-heading);
+  font-weight: 700;
+  font-size: 0.85rem;
+  line-height: 1;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid transparent;
+  transition: border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.pill .hover-circle {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  border-radius: 50%;
+  background: var(--pill-circle, #465CFF);
+  z-index: 1;
+  display: block;
+  pointer-events: none;
+  will-change: transform;
+}
+
+.pill .label-stack {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+  z-index: 2;
+}
+
+.pill .pill-label {
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  line-height: 1;
+  will-change: transform;
+}
+
+.pill .pill-label-hover {
+  position: absolute;
+  left: 0;
+  top: 0;
+  color: var(--pill-hover-text, #FFFFFF);
+  z-index: 3;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  will-change: transform, opacity;
+}
+
+.pill .pill-chevron {
+  transition: transform 200ms ease;
+}
+
+.pill-list-item:hover .pill .pill-chevron {
+  transform: rotate(180deg);
+}
+
+/* Active Pill State — Electric Blue Accent */
+.pill.is-active {
+  background: var(--color-primary, #465CFF);
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(70, 92, 255, 0.25);
+}
+
+.pill.is-active .hover-circle {
+  background: var(--color-secondary, #8055E8);
+}
+
+.pill.is-active::after {
+  content: '';
+  position: absolute;
+  bottom: 3px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  z-index: 4;
+}
+
+/* Hover fallback for prefers-reduced-motion */
+@media (prefers-reduced-motion: reduce) {
+  .pill:hover {
+    background: var(--color-primary, #465CFF);
+    color: #FFFFFF;
+  }
+}
+
+@media (max-width: 1180px) {
+  .pill {
+    padding: 0 11px;
+    font-size: 0.82rem;
+  }
+}
+
+@media (max-width: 1024px) {
+  .pill-nav-items {
+    display: none;
+  }
+}

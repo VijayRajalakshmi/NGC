@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,000
+Your customers are browsing from different devices every hour. Is your website actually ready for all of them?
+
+2
+00:00:06,000 --> 00:00:12,000
+On wide desktops and laptops, layouts expand into structured multi-column grids with crisp hierarchy.
+
+3
+00:00:12,000 --> 00:00:18,000
+On tablets, grids fluidly reflow into balanced two-column views with zero awkward wrapping.
+
+4
+00:00:18,000 --> 00:00:24,000
+And on smartphones, navigation collapses into clean drawers with fast tap-to-call and WhatsApp buttons.
+
+5
+00:00:24,000 --> 00:00:30,000
+We engineer responsive CSS from day one so your brand looks sharp on every screen.
+
+6
+00:00:30,000 --> 00:00:36,000
+Get a responsive business website with Next Gen Crafter Technologies.

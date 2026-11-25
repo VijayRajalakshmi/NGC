@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,000
+Ever wondered how a professional website is actually created from scratch? Here is how we engineer it.
+
+2
+00:00:06,000 --> 00:00:12,000
+We start with business requirement planning and clean UI UX wireframing.
+
+3
+00:00:12,000 --> 00:00:18,000
+Next, we write modular HTML, CSS, JavaScript, and React components for sub-second speed.
+
+4
+00:00:18,000 --> 00:00:24,000
+Then we test every screen size, contact form, and technical SEO tag thoroughly.
+
+5
+00:00:24,000 --> 00:00:30,000
+Finally, we deploy to production with SSL security and search indexing.
+
+6
+00:00:30,000 --> 00:00:36,000
+Let's build something reliable for your business with Next Gen Crafter Technologies.

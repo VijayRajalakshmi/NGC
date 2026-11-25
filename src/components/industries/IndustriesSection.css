@@ -1,0 +1,17 @@
+.industries-section { background: var(--color-bg); }
+.industries-section .section-heading { max-width: 760px; }
+.industries-section h2 { margin: 0; font-family: var(--font-heading); font-size: clamp(2.2rem, 5vw, 4.4rem); letter-spacing: -0.065em; line-height: 1; }
+.industries-section h2 span { color: var(--color-violet); }
+.industry-selector { display: grid; gap: 1rem; }
+.industry-tabs { display: grid; gap: 0.45rem; }
+.industry-tab { display: flex; min-height: 58px; align-items: center; gap: 0.7rem; padding: 0.8rem 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-white); color: var(--color-text-secondary); cursor: pointer; font-size: 0.82rem; font-weight: 700; text-align: left; transition: border-color 180ms ease, color 180ms ease, transform 180ms ease; }
+.industry-tab:hover, .industry-tab.is-active { border-color: var(--color-brand); color: var(--color-brand); transform: translateX(3px); }
+.industry-tab-arrow { margin-left: auto; opacity: 0.4; }
+.industry-detail { min-height: 320px; padding: 1.5rem; border-radius: var(--radius-md); background: var(--color-text); color: var(--color-white); }
+.industry-detail > svg { color: var(--color-cyan); }
+.industry-detail-label { margin: 3rem 0 0.5rem; color: var(--color-cyan); font-size: 0.67rem; font-weight: 800; letter-spacing: 0.12em; }
+.industry-detail h3 { margin: 0; font-family: var(--font-heading); font-size: clamp(1.6rem, 3vw, 2.5rem); letter-spacing: -0.055em; }
+.industry-detail > p:not(.industry-detail-label) { max-width: 420px; margin: 0.9rem 0 1.7rem; color: #cbd5e1; font-size: 0.9rem; line-height: 1.7; }
+.industry-detail > a { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--color-white); font-size: 0.75rem; font-weight: 700; text-decoration: none; }
+.industry-detail > a:hover { color: var(--color-cyan); }
+@media (min-width: 820px) { .industry-selector { grid-template-columns: 0.8fr 1.2fr; align-items: stretch; gap: 2rem; } .industry-detail { min-height: 390px; padding: 2.5rem; } .industry-detail-label { margin-top: 7rem; } }

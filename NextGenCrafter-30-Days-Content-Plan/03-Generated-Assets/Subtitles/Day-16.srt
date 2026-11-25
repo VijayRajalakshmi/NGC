@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,000
+What if every website enquiry automatically reached your Google Sheet the second a customer clicked submit?
+
+2
+00:00:06,000 --> 00:00:12,000
+A prospect fills out your website enquiry form with their name, phone, and service requirement.
+
+3
+00:00:12,000 --> 00:00:18,000
+Our lightweight Google Apps Script webhook receives and validates the test enquiry payload.
+
+4
+00:00:18,000 --> 00:00:24,000
+Within one second, a new row appears in your Google Sheet and an instant email alert hits your inbox.
+
+5
+00:00:24,000 --> 00:00:30,000
+Simple, dependable lead management built directly into tools your team already uses.
+
+6
+00:00:30,000 --> 00:00:36,000
+Let's automate your lead management with Next Gen Crafter Technologies.

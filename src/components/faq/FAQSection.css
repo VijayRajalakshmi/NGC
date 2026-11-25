@@ -1,0 +1,13 @@
+.faq-section { background: var(--color-white); }
+.faq-layout { display: grid; gap: 3rem; }
+.faq-heading h2 { max-width: 470px; margin: 0; font-family: var(--font-heading); font-size: clamp(2.2rem, 5vw, 4rem); letter-spacing: -0.06em; line-height: 1.02; }
+.faq-heading h2 span { color: var(--color-brand); }
+.faq-list { border-top: 1px solid var(--color-border); }
+.faq-item { border-bottom: 1px solid var(--color-border); }
+.faq-item h3 { margin: 0; }
+.faq-item button { display: flex; width: 100%; align-items: center; justify-content: space-between; gap: 1rem; padding: 1.2rem 0; border: 0; background: transparent; color: var(--color-text); cursor: pointer; font-family: var(--font-heading); font-size: 0.95rem; font-weight: 700; text-align: left; }
+.faq-item button svg { flex: 0 0 auto; color: var(--color-brand); transition: transform 180ms ease; }
+.faq-item button[aria-expanded='true'] svg { transform: rotate(180deg); }
+.faq-answer { overflow: hidden; }
+.faq-answer p { max-width: 580px; margin: -0.25rem 0 1.25rem; color: var(--color-text-secondary); font-size: 0.88rem; line-height: 1.7; }
+@media (min-width: 900px) { .faq-layout { grid-template-columns: 0.8fr 1.2fr; gap: 7rem; } }

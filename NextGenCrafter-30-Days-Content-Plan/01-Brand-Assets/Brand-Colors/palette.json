@@ -1,0 +1,16 @@
+{
+  "brand": "Next Gen Crafter Technologies",
+  "tagline": "Craft. Create. Conquer.",
+  "palette": {
+    "primary": "#465CFF",
+    "secondary": "#8055E8",
+    "accent": "#FF684A",
+    "background": "#FAFBFF",
+    "backgroundSoft": "#F2F0FF",
+    "backgroundBlue": "#EDF3FF",
+    "white": "#FFFFFF",
+    "textPrimary": "#131629",
+    "textSecondary": "#4B5568",
+    "border": "#E5E7F2"
+  }
+}

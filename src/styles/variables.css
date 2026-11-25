@@ -1,0 +1,119 @@
+:root {
+  /* =========================================================
+     PALETTE A — ELECTRIC BLUE + VIOLET + CORAL (LIGHT THEME)
+     Strict Light System: 60% White/Soft, 25% Pastel, 10% Blue/Violet, 5% Coral
+  ========================================================= */
+  --color-primary: #465CFF;
+  --color-secondary: #8055E8;
+  --color-accent: #FF684A;
+
+  --color-background: #FAFBFF;
+  --color-background-soft: #F2F0FF;
+  --color-background-blue: #EDF3FF;
+
+  --color-white: #FFFFFF;
+
+  /* High-Contrast Editorial Typography Colors */
+  --color-text-primary: #131629;
+  --color-text-secondary: #4B5568;
+
+  --color-border: #E5E7F2;
+
+  --color-primary-hover: #3549E8;
+  --color-secondary-hover: #7045D8;
+  --color-accent-hover: #E85638;
+  --color-accent-active: #D94814;
+  --color-accent-subtle: rgba(255, 104, 74, 0.12);
+  --color-accent-glow: rgba(255, 104, 74, 0.35);
+
+  /* Light Theme Surfaces & Semantic Aliases */
+  --color-background-light: #FAFBFF;
+  --color-light-bg: #FAFBFF;
+  --color-light-surface: #FFFFFF;
+  --color-light-card: #FFFFFF;
+
+  /* Aliases for backwards compatibility mapped to Light Theme */
+  --color-primary-dark: #FAFBFF;
+  --color-secondary-dark: #F2F0FF;
+  --color-card-dark: #FFFFFF;
+  --color-dark-card: #FFFFFF;
+  --color-dark-surface: #FAFBFF;
+  --color-border-dark: #E5E7F2;
+  --color-dark-border: #E5E7F2;
+  --color-dark-border-subtle: #F0F2FA;
+
+  /* Typography Colors */
+  --color-text-dark: #131629;
+  --color-text-muted: #6E788C;
+  --color-light-secondary-text: #4B5568;
+  --color-text-light: #131629;
+  --color-text-light-secondary: #4B5568;
+  --color-text-light-muted: #6E788C;
+
+  /* Borders */
+  --color-border-light: #E5E7F2;
+  --color-light-border: #E5E7F2;
+  --color-light-border-subtle: #F0F2FA;
+
+  /* Status Colors */
+  --color-success: #10B981;
+  --color-warning: #F59E0B;
+  --color-error: #EF4444;
+
+  /* Semantic Brand Aliases */
+  --color-brand: var(--color-primary);
+  --color-brand-hover: var(--color-primary-hover);
+  --color-bg: var(--color-background);
+  --color-text: var(--color-text-primary);
+  --color-soft-blue: #EDF3FF;
+  --color-soft-violet: #F2F0FF;
+
+  /* =========================================================
+     MODERN GEN-Z TECH TYPOGRAPHY
+  ========================================================= */
+  --font-heading: 'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-body: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-mono: 'JetBrains Mono', 'Fira Code', monospace;
+
+  --type-body: 1rem;
+  --line-body: 1.75;
+
+  /* =========================================================
+     SPACING & LAYOUT
+  ========================================================= */
+  --container-max-width: 1280px;
+  --section-padding-y: clamp(5rem, 8vw, 8rem);
+  --section-padding-sm: clamp(3.5rem, 5.5vw, 5.5rem);
+
+  /* Spacing Tokens */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 1rem;
+  --space-md: 1.75rem;
+  --space-lg: 2.75rem;
+  --space-xl: 4.5rem;
+  --space-2xl: 6.5rem;
+
+  /* Border Radii */
+  --radius-xs: 4px;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-xl: 32px;
+  --radius-full: 9999px;
+
+  /* Elevations (Subtle Light Shadows) */
+  --shadow-sm: 0 2px 8px rgba(32, 36, 58, 0.04);
+  --shadow-md: 0 8px 24px rgba(32, 36, 58, 0.06);
+  --shadow-lg: 0 16px 40px rgba(32, 36, 58, 0.08);
+  --shadow-soft: 0 10px 30px rgba(70, 92, 255, 0.06);
+  --shadow-dark: 0 16px 40px rgba(32, 36, 58, 0.08);
+  --shadow-accent: 0 8px 24px rgba(255, 104, 74, 0.28);
+  --shadow-primary: 0 8px 24px rgba(70, 92, 255, 0.28);
+  --shadow-glow: 0 0 40px rgba(70, 92, 255, 0.15);
+
+  /* Transitions */
+  --transition-fast: 180ms ease;
+  --transition-normal: 280ms ease;
+  --transition-slow: 450ms cubic-bezier(0.16, 1, 0.3, 1);
+}

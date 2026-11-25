@@ -1,0 +1,16 @@
+node_modules/
+dist/
+dist.zip
+.env
+.env.*
+*.log
+.DS_Store
+Thumbs.db
+
+# Video build intermediates and duplicate staged assets
+NextGenCrafter-30-Days-Content-Plan/.video-tools/node_modules/
+NextGenCrafter-30-Days-Content-Plan/.video-tools/cinematic/_build/
+NextGenCrafter-30-Days-Content-Plan/.video-tools/cinematic/_inspect/
+NextGenCrafter-30-Days-Content-Plan/.video-tools/commercial/_build/
+NextGenCrafter-30-Days-Content-Plan/.video-tools/remotion/public/broll/
+NextGenCrafter-30-Days-Content-Plan/.video-tools/remotion/public/audio/

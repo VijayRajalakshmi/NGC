@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,000
+Why does one website cost five thousand rupees while another costs fifty thousand? Here is what changes the price.
+
+2
+00:00:06,000 --> 00:00:12,000
+First is the number of pages and whether you get a generic template or a custom UI UX design.
+
+3
+00:00:12,000 --> 00:00:18,000
+Second is functionality: payment gateways, custom calculators, CRM hooks, and third-party integrations.
+
+4
+00:00:18,000 --> 00:00:24,000
+Third is technical SEO setup, content structuring, and post-launch maintenance.
+
+5
+00:00:24,000 --> 00:00:30,000
+We scope every project transparently based on your exact features and timeline.
+
+6
+00:00:30,000 --> 00:00:36,000
+Tell us your requirements on WhatsApp and get a clear quotation from Next Gen Crafter Technologies.

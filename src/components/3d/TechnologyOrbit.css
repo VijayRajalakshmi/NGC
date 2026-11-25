@@ -1,0 +1,193 @@
+/* =========================================================
+   3D TECHNOLOGY ORBIT STYLES (Light Theme - Palette A)
+========================================================= */
+
+.tech-orbit-container {
+  position: relative;
+  width: 100%;
+  margin-block: 2rem;
+}
+
+.tech-orbit-stage {
+  position: relative;
+  width: 100%;
+  height: 480px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 1200px;
+  overflow: hidden;
+}
+
+/* Orbital Rings Track */
+.orbit-track-ring {
+  position: absolute;
+  border-radius: 50%;
+  border: 1px dashed rgba(70, 92, 255, 0.22);
+  pointer-events: none;
+  transform: rotateX(65deg);
+}
+
+.ring-outer {
+  width: 720px;
+  height: 720px;
+  border-color: rgba(128, 85, 232, 0.2);
+  box-shadow: 0 0 50px rgba(70, 92, 255, 0.05);
+}
+
+.ring-inner {
+  width: 540px;
+  height: 540px;
+  border-color: rgba(70, 92, 255, 0.35);
+}
+
+/* Central Core */
+.orbit-center-core {
+  position: relative;
+  z-index: 50;
+  background: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 2.25rem 2.5rem;
+  text-align: center;
+  min-width: 290px;
+  box-shadow: 0 20px 50px rgba(70, 92, 255, 0.12), 0 0 30px rgba(70, 92, 255, 0.06);
+  transition: transform var(--transition-normal);
+}
+
+.orbit-center-core:hover {
+  transform: scale(1.03);
+}
+
+.core-beacon-pulse {
+  position: absolute;
+  top: -6px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 12px;
+  height: 12px;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+  box-shadow: 0 0 16px var(--color-primary);
+}
+
+.core-category {
+  display: inline-block;
+  font-size: 0.76rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--color-primary);
+  margin-bottom: 0.4rem;
+}
+
+.core-name {
+  font-family: var(--font-heading);
+  font-size: 1.55rem;
+  font-weight: 800;
+  color: var(--color-text-primary);
+  margin-bottom: 0.45rem;
+}
+
+.core-role {
+  font-size: 0.92rem;
+  color: var(--color-text-secondary);
+  margin: 0;
+}
+
+/* Orbit Node Pills */
+.orbit-node-pill {
+  position: absolute;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.65rem 1.25rem;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(8px);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-full);
+  color: var(--color-text-primary);
+  font-family: var(--font-heading);
+  font-size: 0.92rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(32, 36, 58, 0.06);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast), box-shadow var(--transition-fast), color var(--transition-fast);
+  white-space: nowrap;
+}
+
+.orbit-node-pill:hover,
+.orbit-node-pill.is-selected {
+  border-color: var(--color-primary);
+  background: var(--color-white);
+  box-shadow: 0 8px 25px rgba(70, 92, 255, 0.2);
+  color: var(--color-primary);
+}
+
+.orbit-node-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--color-primary);
+  border-radius: 50%;
+  box-shadow: 0 0 8px var(--color-primary);
+}
+
+/* Mobile Responsive Grid Fallback */
+.tech-orbit-mobile-grid {
+  display: none;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.tech-mobile-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.tech-mobile-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 0.35rem;
+}
+
+.tech-mobile-category {
+  font-size: 0.74rem;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  font-weight: 700;
+}
+
+.tech-mobile-card h4 {
+  font-size: 1.15rem;
+  color: var(--color-text-primary);
+  margin: 0;
+}
+
+.tech-mobile-card p {
+  font-size: 0.85rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .tech-orbit-stage {
+    display: none;
+  }
+  .tech-orbit-mobile-grid {
+    display: grid;
+  }
+}
+
+@media (max-width: 540px) {
+  .tech-orbit-mobile-grid {
+    grid-template-columns: 1fr;
+  }
+}

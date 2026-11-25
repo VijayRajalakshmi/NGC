@@ -1,0 +1,122 @@
+.hero-section {
+  position: relative;
+  display: flex;
+  min-height: 760px;
+  align-items: center;
+  overflow: hidden;
+  padding: 9rem 0 5rem;
+}
+
+.hero-grid {
+  position: absolute;
+  z-index: -1;
+  top: 12%;
+  right: -12%;
+  width: 58vw;
+  height: 720px;
+  opacity: 0.42;
+  background-image: linear-gradient(rgba(255, 107, 53, 0.07) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 107, 53, 0.07) 1px, transparent 1px);
+  background-size: 42px 42px;
+  mask-image: radial-gradient(ellipse at center, black 0%, transparent 68%);
+  transform: rotate(-10deg);
+}
+
+.hero-container {
+  display: grid;
+  align-items: center;
+  gap: 4rem;
+}
+
+.hero-content {
+  max-width: 700px;
+}
+
+.hero-content h1 {
+  max-width: 700px;
+  margin: 0;
+  font-family: var(--font-heading);
+  font-size: clamp(2.8rem, 5.4vw, 4rem);
+  font-weight: 800;
+  letter-spacing: -0.065em;
+  line-height: 0.98;
+}
+
+.hero-content h1 span {
+  display: block;
+  color: var(--color-brand);
+}
+
+.hero-description {
+  max-width: 580px;
+  margin: 1.6rem 0 0;
+  color: var(--color-text-secondary);
+  font-size: clamp(1rem, 1.4vw, 1.15rem);
+  line-height: 1.75;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+.button-primary,
+.button-secondary {
+  padding: 0.75rem 1.2rem;
+  font-size: 0.88rem;
+}
+
+.button-primary {
+  background: var(--color-brand);
+  color: var(--color-white);
+  box-shadow: var(--shadow-accent);
+}
+
+.button-primary:hover {
+  background: var(--color-brand-hover);
+  box-shadow: 0 16px 30px rgba(255, 107, 53, 0.35);
+}
+
+.button-secondary {
+  border-color: var(--color-border);
+  background: var(--color-white);
+  color: var(--color-text);
+}
+
+.button-secondary:hover {
+  border-color: var(--color-accent);
+  box-shadow: var(--shadow-soft);
+}
+
+.hero-note {
+  margin: 1.15rem 0 0;
+  color: var(--color-text-secondary);
+  font-size: 0.76rem;
+}
+
+.hero-visual-wrap {
+  min-width: 0;
+}
+
+@media (min-width: 960px) {
+  .hero-container {
+    grid-template-columns: minmax(0, 1.4fr) minmax(390px, 0.85fr);
+    gap: clamp(2rem, 5vw, 4rem);
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-section {
+    min-height: auto;
+    padding-top: 8.5rem;
+  }
+
+  .hero-actions {
+    display: grid;
+  }
+
+  .hero-actions .button {
+    width: 100%;
+  }
+}

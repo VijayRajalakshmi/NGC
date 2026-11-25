@@ -1,0 +1,20 @@
+{
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ],
+  "redirects": [
+    { "source": "/case-studies", "destination": "/work", "permanent": true },
+    { "source": "/blog/website-development-cost-in-chennai", "destination": "/blog/website-development-cost-in-coimbatore", "permanent": true },
+    { "source": "/blog/local-seo-strategies-chennai-businesses", "destination": "/blog/local-seo-strategies-coimbatore-businesses", "permanent": true },
+    { "source": "/services/automation", "destination": "/services/business-automation", "permanent": true },
+    { "source": "/services/mobile-app-development", "destination": "/services/software-development", "permanent": true },
+    { "source": "/services/security-solutions", "destination": "/services/custom-software-development", "permanent": true },
+    { "source": "/services/security-auditing", "destination": "/services/website-maintenance", "permanent": true },
+    { "source": "/services/cctv-installation", "destination": "/services/software-development", "permanent": true },
+    { "source": "/services/pc-laptop-support", "destination": "/contact", "permanent": true },
+    { "source": "/services/online-tutoring", "destination": "/about", "permanent": true },
+    { "source": "/industries/gyms", "destination": "/industries/ecommerce-retail", "permanent": true },
+    { "source": "/industries/real-estate", "destination": "/industries/construction-interior-design", "permanent": true },
+    { "source": "/industries/home-services", "destination": "/industries/construction-interior-design", "permanent": true }
+  ]
+}

@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>D2C Ecommerce Demo | Next Gen Crafter Technologies</title>
+  <style>
+    :root { --primary:#465CFF; --accent:#FF684A; --bg:#FAFBFF; --text:#131629; --border:#E5E7F2; }
+    * { box-sizing:border-box; margin:0; padding:0; font-family:system-ui,sans-serif; }
+    body { background:var(--bg); color:var(--text); padding:32px 24px; }
+    .wrap { max-width:980px; margin:0 auto; }
+    .top { display:flex; justify-content:space-between; align-items:center; margin-bottom:32px; }
+    .badge { background:#FFF0EC; color:var(--accent); padding:6px 14px; border-radius:999px; font-weight:700; font-size:0.82rem; }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:20px; }
+    .product { background:#fff; border:1px solid var(--border); border-radius:18px; padding:22px; }
+    .price { font-size:1.3rem; font-weight:800; color:var(--primary); margin:10px 0; }
+    button { width:100%; background:var(--primary); color:#fff; border:none; padding:12px; border-radius:10px; font-weight:700; cursor:pointer; }
+    #toast { margin-top:20px; padding:14px; border-radius:12px; background:#EDF3FF; color:var(--primary); font-weight:700; display:none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="top">
+      <div><span class="badge">1-Click UPI Checkout Demo</span><h1 style="margin-top:8px;">D2C Online Storefront</h1></div>
+      <strong>Cart: <span id="count">0</span> items</strong>
+    </div>
+    <div class="cards">
+      <div class="product"><h3>Smart Inventory SKU #101</h3><div class="price">₹1,499</div><button onclick="add('SKU #101')">Add to Cart (UPI Ready)</button></div>
+      <div class="product"><h3>Direct Retail Bundle #204</h3><div class="price">₹2,899</div><button onclick="add('SKU #204')">Add to Cart (UPI Ready)</button></div>
+      <div class="product"><h3>Wholesale Pack #309</h3><div class="price">₹4,999</div><button onclick="add('SKU #309')">Add to Cart (UPI Ready)</button></div>
+    </div>
+    <div id="toast"></div>
+  </div>
+  <script>
+    let c = 0;
+    function add(name) {
+      c++;
+      document.getElementById('count').textContent = c;
+      const t = document.getElementById('toast');
+      t.style.display = 'block';
+      t.textContent = '✓ ' + name + ' added. Razorpay / UPI & WhatsApp order alert ready.';
+    }
+  </script>
+</body>
+</html>

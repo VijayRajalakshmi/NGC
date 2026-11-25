@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,000
+Watch a modern business website come to life, step by step.
+
+2
+00:00:06,000 --> 00:00:12,000
+In VS Code, we assemble clean React components for navigation, services, and lead capture.
+
+3
+00:00:12,000 --> 00:00:18,000
+We apply structured CSS tokens for consistent spacing, crisp typography, and balanced brand colors.
+
+4
+00:00:18,000 --> 00:00:24,000
+Next, we inspect the live responsive preview across desktop and mobile viewports.
+
+5
+00:00:24,000 --> 00:00:30,000
+One clean production build later, the business has a fast, SEO-ready digital platform.
+
+6
+00:00:30,000 --> 00:00:36,000
+Need a professional website? Contact Next Gen Crafter Technologies today.

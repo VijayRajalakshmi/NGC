@@ -1,0 +1,93 @@
+.industry-hero {
+  background-color: var(--color-background);
+  background: radial-gradient(circle at 85% 15%, rgba(242, 240, 255, 0.95) 0%, rgba(237, 243, 255, 0.5) 45%, var(--color-background) 80%);
+  color: var(--color-text-primary);
+  padding-top: clamp(3rem, 6vw, 5rem);
+  padding-bottom: clamp(4rem, 7vw, 6rem);
+  border-bottom: 1px solid var(--color-border);
+}
+
+.industry-hero-content {
+  max-width: 820px;
+}
+
+.industry-hero h1 {
+  font-size: clamp(2.2rem, 4.5vw, 3.6rem);
+  color: var(--color-text-primary);
+  margin-top: 0.5rem;
+  margin-bottom: 1.25rem;
+  letter-spacing: -0.03em;
+}
+
+.industry-hero-lead {
+  font-size: 1.15rem;
+  color: var(--color-text-secondary);
+  line-height: 1.65;
+  margin-bottom: 1.75rem;
+}
+
+.industry-pain-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.5rem;
+}
+
+.industry-pain-card {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-top: 4px solid var(--color-primary);
+  border-radius: var(--radius-sm);
+  padding: 1.75rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.industry-pain-card h4 {
+  font-size: 1.15rem;
+  color: var(--color-text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.industry-pain-card p {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  line-height: 1.55;
+  margin: 0;
+}
+
+.industry-solutions-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.industry-solution-box {
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  box-shadow: var(--shadow-sm);
+}
+
+.industry-solution-box h4 {
+  font-size: 1.2rem;
+  color: var(--color-text-primary);
+}
+
+.industry-solution-box p {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  line-height: 1.6;
+  margin: 0;
+}
+
+@media (max-width: 900px) {
+  .industry-pain-grid {
+    grid-template-columns: 1fr;
+  }
+  .industry-solutions-grid {
+    grid-template-columns: 1fr;
+  }
+}

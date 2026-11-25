@@ -1,0 +1,11 @@
+.conversion-primary, .conversion-secondary { padding: 0.75rem 1.15rem; font-size: 0.82rem; }
+.conversion-primary { background: var(--color-brand); color: var(--color-white); box-shadow: var(--shadow-accent); }
+.conversion-primary:hover { background: var(--color-brand-hover); }
+.conversion-secondary { border-color: var(--color-border); background: var(--color-white); color: var(--color-text); }
+.conversion-secondary:hover { border-color: var(--color-accent); box-shadow: var(--shadow-soft); }
+.breadcrumb { display: flex; flex-wrap: wrap; align-items: center; gap: 0.5rem; color: var(--color-text-secondary); font-size: 0.72rem; }
+.breadcrumb span::before { margin-right: 0.5rem; content: '/'; color: var(--color-border); }
+.breadcrumb a { text-decoration: none; }
+.breadcrumb a:hover { color: var(--color-brand); }
+.breadcrumb strong { color: var(--color-text); font-weight: 600; }
+.is-disabled { cursor: not-allowed; opacity: 0.65; }

@@ -1,0 +1,9 @@
+# Next Gen Crafter Technologies — robots.txt
+# https://nextgencrafter.in/
+
+User-agent: *
+Allow: /
+Disallow: /contact-success
+
+Sitemap: https://nextgencrafter.in/sitemap.xml
+Host: https://nextgencrafter.in

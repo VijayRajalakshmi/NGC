@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,000
+Good animations make a website feel alive, modern, and effortless to explore.
+
+2
+00:00:06,000 --> 00:00:12,000
+Scroll-triggered reveals and staggered card cascades help readers digest information naturally.
+
+3
+00:00:12,000 --> 00:00:18,000
+Subtle hover elevation and Framer Motion or GSAP transitions give every click crisp responsiveness.
+
+4
+00:00:18,000 --> 00:00:24,000
+Crucially, animations must support usability using GPU transforms without hurting loading performance.
+
+5
+00:00:24,000 --> 00:00:30,000
+Smooth, restrained motion separates a premium engineering brand from generic templates.
+
+6
+00:00:30,000 --> 00:00:36,000
+Let's create a better website experience with Next Gen Crafter Technologies.

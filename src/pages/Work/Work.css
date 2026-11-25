@@ -1,0 +1,22 @@
+.work-hub-hero { padding-top: 10rem; background: var(--color-bg); }
+.work-hub-content { max-width: 850px; margin-top: 5rem; }
+.work-hub-content h1, .work-hub-cta h2 { margin: 0; font-family: var(--font-heading); font-size: clamp(2.6rem, 6vw, 5.5rem); letter-spacing: -0.07em; line-height: 1; }
+.work-hub-content > p:last-child { max-width: 610px; margin: 1.4rem 0 0; color: var(--color-text-secondary); font-size: 1.05rem; line-height: 1.75; }
+.work-hub-list, .work-hub-cta { background: var(--color-white); }
+.work-cards { display: grid; gap: 1rem; }
+.work-card { display: grid; overflow: hidden; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg); transition: transform 180ms ease, box-shadow 180ms ease; }
+.work-card:hover { box-shadow: var(--shadow-soft); transform: translateY(-5px); }
+.work-card-body { padding: clamp(1.4rem, 4vw, 2.8rem); }
+.work-card-heading { display: flex; align-items: start; justify-content: space-between; }
+.work-card-heading .eyebrow { margin-bottom: 0; }
+.work-card-index { color: var(--color-brand); font-family: var(--font-heading); font-size: 0.75rem; font-weight: 800; }
+.work-card-body h2 { margin: 0; font-family: var(--font-heading); font-size: clamp(1.4rem, 3vw, 2.2rem); letter-spacing: -0.055em; line-height: 1.05; }
+.work-card-body > p:not(.eyebrow) { max-width: 650px; margin: 0.8rem 0 0; color: var(--color-text-secondary); font-size: 0.84rem; line-height: 1.7; }
+.work-card-body strong { color: var(--color-text); }
+.work-card-actions { display: flex; flex-wrap: wrap; gap: 1rem; margin-top: 1.3rem; }
+.work-card-actions a { display: inline-flex; align-items: center; gap: 0.3rem; color: var(--color-text); font-size: 0.77rem; font-weight: 800; text-decoration: none; }
+.work-card-actions a:last-child { color: var(--color-brand); }
+.work-card-body a:hover { color: var(--color-brand); }
+.work-hub-cta .hub-cta-panel { padding: clamp(1.4rem, 5vw, 4rem); border-radius: var(--radius-md); background: linear-gradient(120deg, var(--color-soft-blue), var(--color-soft-violet)); }
+.work-hub-cta h2 { margin-bottom: 1.8rem; font-size: clamp(2rem, 4.5vw, 4rem); }
+@media (min-width: 800px) { .work-card-body { min-height: 260px; } .work-card.is-featured .work-card-body { min-height: 320px; } }

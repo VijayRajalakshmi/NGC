@@ -1,0 +1,23 @@
+1
+00:00:00,000 --> 00:00:06,000
+What actually happens in that split second when you type a website address and press enter?
+
+2
+00:00:06,000 --> 00:00:12,000
+First, your browser asks DNS to translate the domain name into the server address.
+
+3
+00:00:12,000 --> 00:00:18,000
+Next, your browser opens a secure HTTPS connection and requests the website files from the server.
+
+4
+00:00:18,000 --> 00:00:24,000
+The server responds with optimized HTML, stylesheets, and application scripts.
+
+5
+00:00:24,000 --> 00:00:30,000
+Finally, your browser paints the layout and interactive components onto your screen.
+
+6
+00:00:30,000 --> 00:00:36,000
+Technology made simple by Next Gen Crafter Technologies.

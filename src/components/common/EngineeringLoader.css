@@ -1,0 +1,371 @@
+/* =========================================================
+   UNIQUE 3D HEX-CORE ENGINEERING LOADER — PALETTE A (LIGHT)
+========================================================= */
+
+.ngc-boot-curtain {
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  background-color: #FAFBFF;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 1;
+  visibility: visible;
+  transition: opacity 360ms cubic-bezier(0.16, 1, 0.3, 1),
+              transform 360ms cubic-bezier(0.16, 1, 0.3, 1),
+              visibility 360ms ease;
+}
+
+.ngc-boot-curtain.is-exiting {
+  opacity: 0;
+  transform: scale(1.03);
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.ngc-loader-wrapper {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  background-color: var(--color-background, #FAFBFF);
+}
+
+.ngc-loader-route {
+  min-height: 68vh;
+  padding-block: 4rem;
+}
+
+.ngc-loader-boot {
+  min-height: 100vh;
+}
+
+.ngc-loader-grid {
+  position: absolute;
+  inset: 0;
+  background-image:
+    linear-gradient(to right, rgba(70, 92, 255, 0.045) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(70, 92, 255, 0.045) 1px, transparent 1px);
+  background-size: 44px 44px;
+  mask-image: radial-gradient(circle at center, black 30%, transparent 75%);
+  -webkit-mask-image: radial-gradient(circle at center, black 30%, transparent 75%);
+  pointer-events: none;
+}
+
+.ngc-loader-aura {
+  position: absolute;
+  width: 340px;
+  height: 340px;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(70, 92, 255, 0.14) 0%,
+    rgba(128, 85, 232, 0.1) 45%,
+    transparent 72%
+  );
+  filter: blur(28px);
+  pointer-events: none;
+  animation: ngcAuraPulse 2.4s ease-in-out infinite alternate;
+}
+
+.ngc-loader-stage {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.65rem;
+}
+
+/* 3D Isometric Hexagon Reactor */
+.ngc-hex-reactor {
+  position: relative;
+  width: 148px;
+  height: 148px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  perspective: 800px;
+}
+
+.ngc-hex-svg {
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 8px 20px rgba(70, 92, 255, 0.18));
+}
+
+.ngc-hex-outer {
+  stroke-dasharray: 420;
+  stroke-dashoffset: 420;
+  transform-origin: 80px 80px;
+  animation:
+    ngcHexTrace 1.8s cubic-bezier(0.65, 0, 0.35, 1) infinite alternate,
+    ngcHexSpinSlow 12s linear infinite;
+}
+
+.ngc-hex-mid {
+  transform-origin: 80px 80px;
+  animation: ngcHexSpinReverse 8s linear infinite;
+}
+
+.ngc-vertex-dot {
+  fill: #FFFFFF;
+  stroke: #465CFF;
+  stroke-width: 2;
+  animation: ngcVertexPop 1.6s ease-in-out infinite alternate;
+}
+
+.ngc-vertex-dot.v2,
+.ngc-vertex-dot.v5 {
+  stroke: #8055E8;
+  animation-delay: 0.25s;
+}
+
+.ngc-vertex-dot.v3,
+.ngc-vertex-dot.v6 {
+  stroke: #FF684A;
+  animation-delay: 0.5s;
+}
+
+/* 3D Gyroscope Rings */
+.ngc-gyro-ring {
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  border: 1.5px dashed rgba(70, 92, 255, 0.28);
+  transform-style: preserve-3d;
+  pointer-events: none;
+}
+
+.ngc-gyro-ring-1 {
+  animation: ngcGyroOrbit1 3.2s linear infinite;
+}
+
+.ngc-gyro-ring-2 {
+  inset: 16px;
+  border-color: rgba(128, 85, 232, 0.28);
+  animation: ngcGyroOrbit2 2.6s linear infinite;
+}
+
+.ngc-gyro-node {
+  position: absolute;
+  top: -5px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.ngc-gyro-node.node-blue {
+  background-color: #465CFF;
+  box-shadow: 0 0 12px #465CFF;
+}
+
+.ngc-gyro-node.node-coral {
+  background-color: #FF684A;
+  box-shadow: 0 0 12px #FF684A;
+}
+
+/* Central Morphing Prism Core */
+.ngc-core-prism {
+  position: absolute;
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #465CFF 0%, #8055E8 65%, #FF684A 100%);
+  box-shadow:
+    0 10px 25px rgba(70, 92, 255, 0.35),
+    inset 0 1px 2px rgba(255, 255, 255, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: ngcPrismMorph 2.4s cubic-bezier(0.34, 1.56, 0.64, 1) infinite alternate;
+}
+
+.ngc-core-monogram {
+  font-family: var(--font-heading, 'Space Grotesk', sans-serif);
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  letter-spacing: 0.06em;
+}
+
+/* Brand & Progress Telemetry */
+.ngc-loader-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.7rem;
+}
+
+.ngc-loader-brand {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.ngc-loader-title {
+  font-family: var(--font-heading, 'Space Grotesk', sans-serif);
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--color-text-primary, #131629);
+  letter-spacing: -0.03em;
+}
+
+.ngc-loader-badge {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.64rem;
+  font-weight: 700;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  background-color: rgba(70, 92, 255, 0.1);
+  color: var(--color-primary, #465CFF);
+  letter-spacing: 0.12em;
+}
+
+.ngc-loader-bar-track {
+  width: 210px;
+  height: 4px;
+  border-radius: 9999px;
+  background-color: rgba(70, 92, 255, 0.12);
+  overflow: hidden;
+  position: relative;
+}
+
+.ngc-loader-bar-fill {
+  position: absolute;
+  inset: 0;
+  width: 55%;
+  border-radius: 9999px;
+  background: linear-gradient(90deg, #465CFF 0%, #8055E8 55%, #FF684A 100%);
+  animation: ngcBarSweep 1.15s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+}
+
+.ngc-loader-status {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.ngc-status-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: #FF684A;
+  box-shadow: 0 0 8px #FF684A;
+  animation: ngcVertexPop 0.8s ease-in-out infinite alternate;
+}
+
+.ngc-status-text {
+  font-family: var(--font-mono, monospace);
+  font-size: 0.68rem;
+  font-weight: 600;
+  color: var(--color-text-secondary, #4B5568);
+  letter-spacing: 0.16em;
+}
+
+/* Keyframes */
+@keyframes ngcHexTrace {
+  0% {
+    stroke-dashoffset: 340;
+  }
+  100% {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes ngcHexSpinSlow {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes ngcHexSpinReverse {
+  from {
+    transform: rotate(360deg);
+  }
+  to {
+    transform: rotate(0deg);
+  }
+}
+
+@keyframes ngcGyroOrbit1 {
+  0% {
+    transform: rotateX(64deg) rotateY(18deg) rotateZ(0deg);
+  }
+  100% {
+    transform: rotateX(64deg) rotateY(18deg) rotateZ(360deg);
+  }
+}
+
+@keyframes ngcGyroOrbit2 {
+  0% {
+    transform: rotateX(58deg) rotateY(-24deg) rotateZ(360deg);
+  }
+  100% {
+    transform: rotateX(58deg) rotateY(-24deg) rotateZ(0deg);
+  }
+}
+
+@keyframes ngcPrismMorph {
+  0% {
+    transform: scale(0.94) rotate(0deg);
+    border-radius: 14px;
+  }
+  100% {
+    transform: scale(1.06) rotate(45deg);
+    border-radius: 18px;
+  }
+}
+
+@keyframes ngcPrismCounter {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(-45deg);
+  }
+}
+
+.ngc-core-monogram {
+  animation: ngcPrismCounter 2.4s cubic-bezier(0.34, 1.56, 0.64, 1) infinite alternate;
+}
+
+@keyframes ngcBarSweep {
+  0% {
+    transform: translateX(-110%);
+  }
+  100% {
+    transform: translateX(200%);
+  }
+}
+
+@keyframes ngcVertexPop {
+  0% {
+    opacity: 0.45;
+    transform: scale(0.88);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.15);
+  }
+}
+
+@keyframes ngcAuraPulse {
+  0% {
+    transform: scale(0.92);
+    opacity: 0.7;
+  }
+  100% {
+    transform: scale(1.1);
+    opacity: 1;
+  }
+}

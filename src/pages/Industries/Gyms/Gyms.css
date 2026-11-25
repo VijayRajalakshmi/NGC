@@ -1,0 +1,46 @@
+.gym-hero { padding-top: 10rem; background: var(--color-bg); }
+.gym-hero-content { max-width: 900px; margin-top: 5rem; }
+.gym-hero h1 { margin: 0; font-family: var(--font-heading); font-size: clamp(2.6rem, 7vw, 6rem); letter-spacing: -0.075em; line-height: 0.98; }
+.gym-hero h1 span { color: var(--color-brand); }
+.gym-hero-content > p:not(.eyebrow) { max-width: 650px; margin: 1.4rem 0 2rem; color: var(--color-text-secondary); font-size: 1.05rem; line-height: 1.75; }
+.gym-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; }
+.gym-hero-mark { display: flex; align-items: center; gap: 0.8rem; max-width: 450px; margin-top: 5rem; color: var(--color-text-secondary); font-size: 0.78rem; }
+.gym-hero-mark svg { flex: 0 0 auto; color: var(--color-violet); }
+.gym-problem, .gym-systems, .gym-faq { background: var(--color-white); }
+.gym-section-heading { max-width: 760px; margin-bottom: 2.5rem; }
+.gym-section-heading h2, .gym-showcase h2, .gym-audit h2 { margin: 0; font-family: var(--font-heading); font-size: clamp(2.1rem, 5vw, 4.3rem); letter-spacing: -0.065em; line-height: 1.02; }
+.gym-section-heading > p:last-child, .gym-showcase p, .gym-audit p { max-width: 550px; margin: 1rem 0 0; color: var(--color-text-secondary); line-height: 1.75; }
+.gym-needs-grid { display: grid; gap: 0.8rem; }
+.gym-needs-grid article { position: relative; min-height: 260px; padding: 1.4rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg); }
+.gym-needs-grid article > svg { color: var(--color-brand); }
+.gym-needs-grid article > span { position: absolute; top: 1.4rem; right: 1.4rem; color: var(--color-text-secondary); font-family: var(--font-heading); font-size: 0.75rem; font-weight: 800; }
+.gym-needs-grid h3 { margin: 4rem 0 0.6rem; font-family: var(--font-heading); font-size: 1.35rem; letter-spacing: -0.04em; }
+.gym-needs-grid p { max-width: 280px; margin: 0; color: var(--color-text-secondary); font-size: 0.85rem; line-height: 1.7; }
+.gym-system-grid { display: grid; gap: 0.8rem; }
+.gym-system-card { min-height: 350px; padding: 1.5rem; border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg); }
+.gym-system-dark { background: var(--color-text); color: var(--color-white); }
+.gym-system-dark .eyebrow { color: var(--color-cyan); }
+.gym-system-card h3 { max-width: 330px; margin: 1.4rem 0 1.2rem; font-family: var(--font-heading); font-size: 1.5rem; letter-spacing: -0.05em; line-height: 1.08; }
+.gym-system-card ul { display: grid; gap: 0.65rem; margin: 0; padding: 0; list-style: none; color: var(--color-text-secondary); font-size: 0.8rem; }
+.gym-system-dark ul { color: #cbd5e1; }
+.gym-system-card li { display: flex; gap: 0.45rem; }
+.gym-system-card li svg { flex: 0 0 auto; color: var(--color-brand); }
+.gym-system-card a { display: inline-flex; align-items: center; gap: 0.35rem; margin-top: 2rem; color: var(--color-text); font-size: 0.75rem; font-weight: 800; text-decoration: none; }
+.gym-system-dark a { color: var(--color-white); }
+.gym-system-card a:hover { color: var(--color-brand); }
+.gym-showcase { background: var(--color-bg); }
+.gym-showcase-layout { display: grid; gap: 3rem; align-items: center; }
+.gym-showcase .button { margin-top: 1.8rem; }
+.gym-flow { display: grid; gap: 0.55rem; }
+.gym-flow span { display: flex; min-height: 58px; align-items: center; padding: 0.8rem 1rem; border: 1px solid var(--color-border); border-radius: var(--radius-sm); background: var(--color-white); color: var(--color-text); font-size: 0.78rem; font-weight: 700; }
+.gym-flow span:nth-child(2), .gym-flow span:nth-child(4) { margin-left: 1.5rem; border-color: rgba(255, 107, 53, 0.28); color: var(--color-brand); }
+.gym-flow span:nth-child(3) { margin-left: 3rem; background: var(--color-accent-subtle); }
+.gym-faq-list { border-top: 1px solid var(--color-border); }
+.gym-faq details { padding: 1.15rem 0; border-bottom: 1px solid var(--color-border); }
+.gym-faq summary { cursor: pointer; font-family: var(--font-heading); font-size: 0.9rem; font-weight: 700; }
+.gym-faq details p { max-width: 620px; margin: 0.8rem 0 0; color: var(--color-text-secondary); font-size: 0.85rem; line-height: 1.7; }
+.gym-audit { background: var(--color-white); }
+.gym-audit-layout { display: grid; gap: 2rem; align-items: start; }
+@media (min-width: 700px) { .gym-needs-grid, .gym-system-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 850px) { .gym-showcase-layout { grid-template-columns: 0.9fr 1.1fr; gap: 6rem; } .gym-audit-layout { grid-template-columns: 0.8fr 1.2fr; gap: 5rem; } }
+@media (max-width: 480px) { .gym-actions { display: grid; } .gym-actions .button { width: 100%; } .gym-flow span:nth-child(2), .gym-flow span:nth-child(3), .gym-flow span:nth-child(4) { margin-left: 0.7rem; } }

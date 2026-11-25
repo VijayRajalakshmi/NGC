@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lead Automation Demo | Next Gen Crafter Technologies</title>
+  <style>
+    body { font-family:system-ui,sans-serif; background:#FAFBFF; color:#131629; padding:32px 24px; }
+    .wrap { max-width:920px; margin:0 auto; }
+    .flow { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:14px; margin:24px 0; }
+    .node { background:#fff; border:1px solid #E5E7F2; border-radius:14px; padding:18px; text-align:center; font-weight:700; }
+    .node.active { border-color:#465CFF; background:#EDF3FF; color:#465CFF; }
+    button { background:#465CFF; color:#fff; border:none; padding:12px 22px; border-radius:999px; font-weight:700; cursor:pointer; }
+    pre { background:#131629; color:#E5E7F2; padding:18px; border-radius:14px; margin-top:20px; overflow-x:auto; font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Website → Google Sheets → Email &amp; WhatsApp Automation</h1>
+    <div class="flow">
+      <div class="node active" id="n1">1. Website Form</div>
+      <div class="node" id="n2">2. Apps Script Webhook</div>
+      <div class="node" id="n3">3. Google Sheets Row</div>
+      <div class="node" id="n4">4. Instant Team Alert</div>
+    </div>
+    <button onclick="simulate()">Simulate Test Enquiry</button>
+    <pre id="log">// Click "Simulate Test Enquiry" to preview automated lead routing (test data only)</pre>
+  </div>
+  <script>
+    function simulate() {
+      ['n2','n3','n4'].forEach((id, i) => setTimeout(() => document.getElementById(id).classList.add('active'), (i + 1) * 350));
+      document.getElementById('log').textContent = JSON.stringify({
+        status: "200 OK",
+        source: "Website Enquiry Form",
+        leadName: "Test Business Owner",
+        city: "Coimbatore",
+        sheetRowAppended: true,
+        emailAlertSent: true,
+        whatsappRoute: "+91 88381 71655"
+      }, null, 2);
+    }
+  </script>
+</body>
+</html>

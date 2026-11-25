@@ -1,0 +1,7 @@
+.testimonials-section { background: var(--color-bg); }
+.feedback-panel { max-width: 850px; padding: clamp(1.5rem, 5vw, 4rem); border: 1px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-white); }
+.feedback-panel > svg { color: var(--color-violet); }
+.feedback-panel .eyebrow { margin-top: 2.5rem; }
+.feedback-panel h2 { margin: 0; font-family: var(--font-heading); font-size: clamp(2rem, 4.5vw, 3.8rem); letter-spacing: -0.06em; line-height: 1.02; }
+.feedback-panel h2 span { color: var(--color-violet); }
+.feedback-panel > p:last-child { max-width: 430px; margin: 1rem 0 0; color: var(--color-text-secondary); }

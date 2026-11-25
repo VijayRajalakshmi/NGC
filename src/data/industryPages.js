@@ -1,0 +1,40 @@
+const industryPages = {
+  construction: {
+    path: '/industries/construction',
+    name: 'Construction',
+    title: 'Digital systems built for construction businesses',
+    metaTitle: 'Construction Website & SEO Services | Next Gen Crafter Technologies',
+    metaDescription: 'Business-focused websites, local visibility and lead capture systems for construction businesses.',
+    intro: 'Professional websites and local visibility systems that help construction businesses establish credibility and generate enquiries.',
+    problem: 'Prospective customers need confidence in your capability, process and work before they take the next step.',
+    solution: 'We help construction businesses present their services clearly, build local relevance and create practical enquiry paths.',
+    needs: ['Clear service and capability presentation', 'Project and work showcase', 'Local visibility foundations', 'Direct enquiry and follow-up paths'],
+    related: ['/services/web-development', '/services/local-seo', '/services/automation'],
+  },
+  'real-estate': {
+    path: '/industries/real-estate',
+    name: 'Real Estate',
+    title: 'Digital experiences designed for real estate',
+    metaTitle: 'Real Estate Website & Lead Generation Services | Next Gen Crafter Technologies',
+    metaDescription: 'Digital experiences, search visibility and lead capture systems for real estate businesses.',
+    intro: 'Digital experiences designed to showcase properties, build trust and capture buyer enquiries.',
+    problem: 'Property decisions involve questions, comparisons and trust. A fragmented digital experience can make that journey harder.',
+    solution: 'We shape property-focused experiences that make information easier to explore and the enquiry path easier to follow.',
+    needs: ['Property and service presentation', 'Mobile-first browsing journeys', 'Search and local relevance', 'Buyer enquiry capture'],
+    related: ['/services/web-development', '/services/seo', '/services/automation'],
+  },
+  'home-services': {
+    path: '/industries/home-services',
+    name: 'Home Services',
+    title: 'A clearer digital path for home services',
+    metaTitle: 'Home Services Website & Local SEO | Next Gen Crafter Technologies',
+    metaDescription: 'Local search visibility, conversion-focused websites and lead capture for home service businesses.',
+    intro: 'Local search visibility, conversion-focused websites and lead capture for service businesses.',
+    problem: 'When a customer needs help, they want to understand your service, trust the business and contact you quickly.',
+    solution: 'We connect local discovery, clear service communication and simple enquiry flows around the way customers choose providers.',
+    needs: ['Service and area clarity', 'Google Business Profile direction', 'Trust-building content', 'Calls, forms and WhatsApp pathways when configured'],
+    related: ['/services/local-seo', '/services/web-development', '/services/automation'],
+  },
+}
+
+export default industryPages
